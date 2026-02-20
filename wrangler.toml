@@ -1,0 +1,7 @@
+name = "7th-ivory-portfolio"          # Change this to something unique/lowercase/hyphens (your Worker name)
+compatibility_date = "2026-02-20"     # Today's date or newer (format YYYY-MM-DD)
+pages_build_output_dir = "."          # We serve files from the root folder
+
+[assets]
+directory = "."                       # All files in this folder (and subfolders) are static assets
+binding = "ASSETS"                    # Optional but recommended
